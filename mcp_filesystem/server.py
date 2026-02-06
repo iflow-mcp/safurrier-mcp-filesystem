@@ -86,8 +86,7 @@ def get_components() -> Dict[str, Any]:
 # Create the FastMCP instance
 mcp = FastMCP(
     name="Filesystem MCP Server",
-    instructions="Provides secure access to the filesystem through MCP",
-    dependencies=[],
+    instructions="Provides secure access to the filesystem through MCP"
 )
 
 
